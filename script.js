@@ -43,7 +43,7 @@ document.getElementById('whatsappForm').addEventListener('submit', function(even
     const message = document.getElementById('senderMessage').value;
 
   
-    const phoneNumber = "212708267705"; 
+    const phoneNumber = "212713417806"; 
 
     // Format the message for WhatsApp
     const rawMessage = `*New Website Inquiry!*\n\n*Name:* ${name}\n*Email:* ${email}\n*Message:* ${message}`;
